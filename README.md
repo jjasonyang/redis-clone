@@ -37,7 +37,7 @@ OK
 
 ## Roadmap
 - [x] Command loop with GET, SET and DEL
-- [ ] Split commands into functions
+- [x] Split commands into functions
 - [ ] TCP server
 - [ ] Handle many clients at once
 - [ ] Save data to disk
